@@ -63,3 +63,5 @@ While building this project, I practiced:
 This is a personal learning project built primarily through my own problem-solving and JavaScript knowledge.
 
 The main goal was to strengthen my understanding of JavaScript fundamentals while building a functional application that interacts with a real API.
+## LICENSE
+This project has been licensed under MIT license 
