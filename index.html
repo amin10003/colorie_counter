@@ -3,39 +3,46 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
-    <script defer src="script.js"></script>
+    <title>Fixing</title>
+    <script type="module" src="/fixing_folder/js/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body>
     <div
-      id="cont"
-      class="flex flex-col justify-center items-center bg-gradient-to-r from-cyan-500 to-blue-500 min-h-screen"
+      id="main_conta"
+      class="w-full min-h-screen bg-[#1B1F1A] flex items-center justify-center"
     >
-      <!-- Form To add -->
-      <form
-        class="card shadow-lg shadow-[#333] rounded-lg grid grid-cols-3 w-[600px] py-4 text-xl px-4"
+      <div
+        id="min_cont"
+        class="w-[450px] h-[500px] pt-5 flex flex-col items-center justify-start gap-6 bg-[#0A0C09] text-white rounded-lg shadow-lg shadow-[#00]"
       >
-        <h1 class="font-bold text-2xl col-span-3 b text-center mb-4">
-         Total Fat Checker
-        </h1>
-
-        <input id="inputV" type="text" class="h-[30px] rounded-lg px-2 col-span-2" />
-
-        <button
-          type="submit"
-          class=" font-bold mx-2 bg-cyan-700  rounded-xl text-white hover:bg-cyan-900 hover:scale-105 transform transition duration-300"
-        >
-          Add Food
-        </button>
-        <!-- Dive to display result -->
-        <div
-          id="resultDiv"
-          class="hidden card col-span-3 rounded-lg flex flex-col justify-between items-left px-4 w-[600px] py-4 text-xl"
-        >
-          <ul id="foodItem"></ul>
+        <div id="form_cont" class="space-y-6">
+          <h1 class="text-center text-[#8CB31D] font-bold text-3xl">
+            Fixed calorie Counter Food
+          </h1>
+          <form id="food_form" class="flex gap-4">
+            <input
+              type="text"
+              name="food"
+              id="food"
+              placeholder="Enter Food"
+              required
+              maxlength="20"
+              minlength="2"
+              class="outline-none focus:outline-[#8CB31D] px-4 py-2 rounded-md h-8 w-2/3"
+            />
+            <button
+              type="submit"
+              class="bg-[#2D3F0E] w-24 font-semibold text-white px-2 rounded-lg hover:bg-[#8CB31D] h-8"
+            >
+              Add
+            </button>
+          </form>
         </div>
-      </form>
+        <div id="display_result" class="flex flex-col items-start w-full px-6">
+          <h1 class="font-semibold my-4 text-2xl text-[#8CB31D]">Food Fat</h1>
+        </div>
+      </div>
     </div>
   </body>
 </html>
