@@ -1,27 +1,23 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fixing</title>
     <!-- <script type="module" src="./js/script.js"></script> -->
     <script type="module" src="./js/script.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
   </head>
   <body>
-    <div
-      id="main_conta"
-      class="w-full min-h-screen bg-[#1B1F1A] flex items-center justify-center"
-    >
-      <div
-        id="min_cont"
-        class="w-[450px] h-[500px] pt-5 flex flex-col items-center justify-start gap-6 bg-[#0A0C09] text-white rounded-lg shadow-lg shadow-[#00]"
-      >
+    <div id="main_conta"
+      class="w-full min-h-screen bg-[#1B1F1A] flex items-center justify-center">
+      <div id="min_cont"
+        class="w-full max-w-[450px] min-h-[500px] h-auto p-5 flex flex-col items-center justify-start gap-6 bg-[#0A0C09] text-white rounded-lg shadow-lg">
         <div id="form_cont" class="space-y-6">
           <h1 class="text-center text-[#8CB31D] font-bold text-3xl">
             Fixed calorie Counter Food
           </h1>
-          <form id="food_form" class="flex gap-4">
+          <form id="food_form" class="flex flex-col sm:flex-row gap-4 w-full">
             <input
               type="text"
               name="food"
@@ -30,12 +26,8 @@
               required
               maxlength="20"
               minlength="2"
-              class="outline-none focus:outline-[#8CB31D] px-4 py-2 rounded-md h-8 w-2/3"
-            />
-            <button
-              type="submit"
-              class="bg-[#2D3F0E] w-24 font-semibold text-white px-2 rounded-lg hover:bg-[#8CB31D] h-8"
-            >
+              class="outline-none focus:outline-[#8CB31D] px-4 py-2 rounded-md h-10 w-full sm:w-2/3 text-black bg-white">
+            <button type="submit" class="bg-[#2D3F0E] w-full sm:w-24 font-semibold text-white px-2 rounded-lg hover:bg-[#8CB31D] h-10">
               Add
             </button>
           </form>
