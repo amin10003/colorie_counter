@@ -1,4 +1,4 @@
-import CalorieData from "/js/api.js";
+import CalorieData from "./api.js";
 
 function getStoredFood() {
   const saved_food = localStorage.getItem("food_list");

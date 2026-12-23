@@ -1,5 +1,5 @@
-import getStoredFood from "/js/get_food.js";
-import CalorieData from "/js/api.js";
+import getStoredFood from "./get_food.js";
+import CalorieData from "./api.js";
 
 console.log("Fixing....");
 const form = document.getElementById("food_form");
